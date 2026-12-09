@@ -1,25 +1,25 @@
 class Mdkg < Formula
   desc "Shared memory and traffic control for coding agents"
   homepage "https://mdkg.dev"
-  version "0.7.8"
+  version "0.7.9"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/mdkg-dev/mdkg/releases/download/v0.7.8/mdkg-aarch64-apple-darwin.tar.gz"
-      sha256 "cef71e1ae1de94e2c9a7de36260cc14147a272abe4e847f041833bd6684767bd"
+      url "https://github.com/mdkg-dev/mdkg/releases/download/v0.7.9/mdkg-aarch64-apple-darwin.tar.gz"
+      sha256 "42504548385f1eefcc7496ccf9d2c9d58a3a2ac609c4fc9c3d3238ced8660491"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mdkg-dev/mdkg/releases/download/v0.7.8/mdkg-x86_64-apple-darwin.tar.gz"
-      sha256 "dd914209c1bd243927bc3b4e8f1dfe63d3d4a728235925304c520d246fd3075d"
+      url "https://github.com/mdkg-dev/mdkg/releases/download/v0.7.9/mdkg-x86_64-apple-darwin.tar.gz"
+      sha256 "e203adc34f0471d6eb9043c2b520f68540f2027f32682d40e3e50ad5b5267c49"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/mdkg-dev/mdkg/releases/download/v0.7.8/mdkg-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1535b692d109f60791793c530cbc8497e49d126cef50f2297bc8d04dd607f75b"
+      url "https://github.com/mdkg-dev/mdkg/releases/download/v0.7.9/mdkg-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bf57450f8a516650fad149fdf2517bf7198f477efa373f498b35eec0412ed152"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mdkg-dev/mdkg/releases/download/v0.7.8/mdkg-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "453b11cee73e4e4c3e06141c06d2d54828a8d32c0f299e9c10d1e417c097ad11"
+      url "https://github.com/mdkg-dev/mdkg/releases/download/v0.7.9/mdkg-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0b094cdfe2e4135dd76c9e06f63da04261736f4ed122fafb8ffa7316d3b56213"
     end
   end
   license "MIT"
